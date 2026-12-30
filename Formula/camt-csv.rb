@@ -5,21 +5,21 @@
 class CamtCsv < Formula
   desc "Convert financial statements (CAMT.053 XML, PDF, Revolut CSV, Selma CSV) to standardized CSV with AI-powered categorization"
   homepage "https://github.com/fjacquet/camt-csv"
-  version "4.4.3"
+  version "4.4.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.3/camt-csv_4.4.3_darwin_amd64.tar.gz"
-      sha256 "626d57d8438835c127f21c69ec278b8c9f5232220e471ef2de12b6c872b675b0"
+      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.4/camt-csv_4.4.4_darwin_amd64.tar.gz"
+      sha256 "4c4157f29161cfe9062bc8740756891592186fe62a628f523d6eb1fd3714c1da"
 
       define_method(:install) do
         bin.install "camt-csv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.3/camt-csv_4.4.3_darwin_arm64.tar.gz"
-      sha256 "264a603d227fa821cc9eea6d724876963d00486870f828aa99b5ce1ec9eacbc3"
+      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.4/camt-csv_4.4.4_darwin_arm64.tar.gz"
+      sha256 "ae8230d2eb3d18685d161075f8f1fc58cbce018732e190e08a8ecf69d753b74f"
 
       define_method(:install) do
         bin.install "camt-csv"
@@ -29,15 +29,15 @@ class CamtCsv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.3/camt-csv_4.4.3_linux_amd64.tar.gz"
-      sha256 "edd36d310fac95cbbf2069660fb01660ee59c9157afc61bf5e3b34f76b01f447"
+      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.4/camt-csv_4.4.4_linux_amd64.tar.gz"
+      sha256 "98157fb781351e28acd5abf7807c5ec576cda60c1dcf65a57deeffe6a225a091"
       define_method(:install) do
         bin.install "camt-csv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.3/camt-csv_4.4.3_linux_arm64.tar.gz"
-      sha256 "126e7c2a8c7d86cc6d6f2e072faa1b8c9642c49ff3b3796e07e2c8ca090872b6"
+      url "https://github.com/fjacquet/camt-csv/releases/download/v4.4.4/camt-csv_4.4.4_linux_arm64.tar.gz"
+      sha256 "46f9b9ceb84abb9e6967122258159f7662aab1be2ae724bb58ff485bddce292d"
       define_method(:install) do
         bin.install "camt-csv"
       end
